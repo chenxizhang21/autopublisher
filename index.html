@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoPublisher: Privacy Policy and Data Deletion</title>
+<meta name="description" content="Privacy policy, data deletion instructions and terms of service for AutoPublisher.">
+<style>
+  :root { color-scheme: light dark; --text: #1c2024; --soft: #5b636c; --line: #d9dde2; --link: #0b57b7; --bg: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e6e8ea; --soft: #a3abb4; --line: #353b42; --link: #8ab8ff; --bg: #14171a; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; }
+  h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.6rem 0 .6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 1.6rem 0 .3rem; }
+  p, ul, ol { margin: .6rem 0; }
+  li { margin: .35rem 0; }
+  a { color: var(--link); }
+  .soft { color: var(--soft); }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 32rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+
+<h1 id="privacy">AutoPublisher Privacy Policy</h1>
+<p class="soft">Effective 18 December 2026</p>
+
+<p>AutoPublisher is a private tool run by one person (the "operator"). It publishes the operator's own lyric videos to
+Facebook Pages and Instagram professional accounts that the operator manages. It is not offered to the public, and
+nobody else can sign up for it or sign in to it.</p>
+
+<p>On this page: <a href="#privacy">Privacy policy</a> · <a href="#data-deletion">Data deletion instructions</a> ·
+<a href="#terms">Terms of service</a> · <a href="#contact">Contact</a></p>
+
+<h2>What AutoPublisher stores</h2>
+<div class="scroll">
+<table>
+<tr><th>Information</th><th>Why</th></tr>
+<tr><td>Access tokens issued by Meta for the operator's login and the connected Facebook Pages, and the app's own ID and
+secret</td><td>To publish to the connected accounts, and to check that access is still valid</td></tr>
+<tr><td>Names and IDs of the connected Facebook Pages, and usernames and IDs of the Instagram accounts linked to
+them</td><td>To make sure each video goes to the right account</td></tr>
+<tr><td>A record of each post: the video, its caption, the account, the post's ID and link, its status, times, and any error
+message</td><td>To publish each video once per account, retry failed posts and report the result</td></tr>
+<tr><td>Activity logs, which can include video names, post links and error messages</td><td>To find and fix
+problems</td></tr>
+<tr><td>A copy of each published video</td><td>The operator's own archive</td></tr>
+</table>
+</div>
+
+<p>AutoPublisher never asks for, receives or stores Facebook or Instagram passwords. The operator signs in on Meta's own
+pages.</p>
+
+<h2>How AutoPublisher uses Meta's APIs</h2>
+<p>With the operator's permission, AutoPublisher uses Meta's Graph API to:</p>
+<ul>
+<li>list the Facebook Pages the operator manages and the Instagram accounts linked to them, when the accounts are
+connected;</li>
+<li>upload videos with their captions and publish them as reels;</li>
+<li>read the status and link of the posts it makes;</li>
+<li>read the account's most recent Instagram posts (ID, caption, link and time) when a post was interrupted, to avoid
+publishing it twice. Only the ID and link of the matching post are kept;</li>
+<li>check whether an access token is valid and when access expires.</li>
+</ul>
+<p>It does not collect information about followers, viewers or people who comment. It does not read private messages. It
+does not use Meta data for advertising, analytics or profiling, and it does not sell it.</p>
+
+<h2>Who receives information</h2>
+<ul>
+<li><strong>Meta</strong> receives the videos, captions and publishing requests. Published posts are public on Facebook and
+Instagram, under Meta's own terms and <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>.</li>
+<li><strong>Telegram</strong> delivers notifications to the operator's own private chat. They can contain the video's name, the
+platform, links to the posts, the number of posts waiting, the Page's name, and error messages. Access tokens, app
+secrets and passwords are not sent. Telegram handles these messages under its own
+<a href="https://telegram.org/privacy">privacy policy</a>.</li>
+</ul>
+<p>The same tool also publishes the operator's videos to TikTok, through the operator's own signed-in browser sessions.
+Information obtained from Meta is not sent to TikTok.</p>
+<p>Information is not shared with anyone else, unless the law requires it.</p>
+
+<h2>Storage and security</h2>
+<p>AutoPublisher runs on the operator's own computer, and the information above is stored there. The file holding Meta access
+tokens and the app secret is restricted to the operator's account on that computer. Connections to Meta and Telegram are
+encrypted (HTTPS).</p>
+
+<h2>How long information is kept</h2>
+<ul>
+<li><strong>Access tokens</strong> are kept until they are replaced by a new login or deleted. They stop working when they
+expire or when access is removed on Facebook.</li>
+<li><strong>Post records, logs and archived videos</strong> have no automatic expiry. They are kept until the operator deletes
+them.</li>
+<li><strong>Telegram notifications</strong> stay in the operator's chat until they are deleted there.</li>
+</ul>
+
+<h2>This website</h2>
+<p>This page sets no cookies and has no analytics or tracking. It is hosted on GitHub Pages, and GitHub may log visitors' IP
+addresses for security, as described in its
+<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>If AutoPublisher's use of information changes, this page will be updated along with its effective date.</p>
+
+<h2 id="data-deletion">Data Deletion Instructions</h2>
+<p>If you connected a Facebook Page or Instagram account to AutoPublisher, you can remove its access and have its data
+deleted.</p>
+
+<h3>1. Remove AutoPublisher's access</h3>
+<ol>
+<li>On Facebook, open <strong>Settings &amp; privacy</strong>, then <strong>Settings</strong>.</li>
+<li>Open <strong>Business integrations</strong>. If AutoPublisher is not listed there, look in <strong>Apps and
+websites</strong>.</li>
+<li>Select <strong>AutoPublisher</strong>, then <strong>Remove</strong>.</li>
+</ol>
+<p>This stops AutoPublisher from using the connected accounts. It does not by itself erase information already stored.</p>
+
+<h3>2. Ask for stored data to be deleted</h3>
+<p>Write to the <a href="#contact">contact address below</a> with the subject "AutoPublisher data deletion" and the name of
+the Facebook Page or Instagram account. Never send a password or an access token.</p>
+<p>Within 30 days, the operator will delete the account's access tokens, names and IDs, post records, related log entries and
+related Telegram notifications, and will confirm by reply.</p>
+
+<h3>3. Delete published posts</h3>
+<p>Posts already published stay on Facebook and Instagram until they are deleted there. Someone who manages the Page or account
+can delete them in Facebook or Instagram.</p>
+
+<h2 id="terms">Terms of Service</h2>
+<ul>
+<li>AutoPublisher is for the operator's use only, with accounts the operator is authorised to manage.</li>
+<li>Its use must follow the <a href="https://www.facebook.com/legal/terms">Facebook Terms</a>, the
+<a href="https://help.instagram.com/581066165581870">Instagram Terms of Use</a> and the
+<a href="https://developers.facebook.com/terms/">Meta Platform Terms</a>.</li>
+<li>The operator is responsible for the content that is published.</li>
+<li>AutoPublisher is provided as is, without a guarantee that it will always be available or free of errors.</li>
+<li>AutoPublisher is independent and is not affiliated with or endorsed by Meta, Telegram or TikTok.</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p>For privacy questions and data deletion requests:
+<a href="mailto:YOUR-EMAIL-HERE">YOUR-EMAIL-HERE</a></p>
+
+</main>
+</body>
+</html>
